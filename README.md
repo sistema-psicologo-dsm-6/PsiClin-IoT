@@ -5,6 +5,9 @@ O firmware [PsiClin_PIR.ino](PsiClin_PIR/PsiClin_PIR.ino) usa um ESP32 DevKit cl
 
 ### [Link do Código no Wokwi](https://wokwi.com/projects/482429393055873025)
 
+### [Link das fotos e vídeo](https://drive.google.com/drive/folders/1YLa7TGHoflFyiV-bO7auGJ1JDRmDFVSR?usp=sharing) no Drive do dispositivo físico.
+
+
 ## Ligação
 
 | HC-SR501 | ESP32 |
